@@ -1,0 +1,69 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e6]: MindForge
+    - navigation [ref=e7]:
+      - link "🏠 首页" [ref=e8] [cursor=pointer]:
+        - /url: /dashboard
+        - generic [ref=e9]: 🏠
+        - generic [ref=e10]: 首页
+      - link "📚 知识库" [ref=e11] [cursor=pointer]:
+        - /url: /books
+        - generic [ref=e12]: 📚
+        - generic [ref=e13]: 知识库
+      - link "🎓 学习中心" [ref=e14] [cursor=pointer]:
+        - /url: /learning
+        - generic [ref=e15]: 🎓
+        - generic [ref=e16]: 学习中心
+      - link "🔥 热点追踪" [ref=e17] [cursor=pointer]:
+        - /url: /topics
+        - generic [ref=e18]: 🔥
+        - generic [ref=e19]: 热点追踪
+      - link "📝 选题策划" [ref=e20] [cursor=pointer]:
+        - /url: /selection
+        - generic [ref=e21]: 📝
+        - generic [ref=e22]: 选题策划
+      - link "✍️ 内容创作" [ref=e23] [cursor=pointer]:
+        - /url: /content
+        - generic [ref=e24]: ✍️
+        - generic [ref=e25]: 内容创作
+      - link "📤 分发管理" [ref=e26] [cursor=pointer]:
+        - /url: /distribution
+        - generic [ref=e27]: 📤
+        - generic [ref=e28]: 分发管理
+      - link "📊 数据反馈" [ref=e29] [cursor=pointer]:
+        - /url: /feedback
+        - generic [ref=e30]: 📊
+        - generic [ref=e31]: 数据反馈
+  - generic [ref=e32]:
+    - banner [ref=e33]:
+      - heading "MindForge" [level=1] [ref=e34]
+      - generic [ref=e35]:
+        - button "通知" [ref=e36] [cursor=pointer]
+        - generic [ref=e37]: U
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - heading "知识库" [level=1] [ref=e41]
+          - button "添加书籍" [ref=e42] [cursor=pointer]
+        - generic [ref=e43]:
+          - link "📖 深度学习 Ian Goodfellow 已完成" [ref=e44] [cursor=pointer]:
+            - /url: /books/1
+            - generic [ref=e46]: 📖
+            - generic [ref=e47]:
+              - heading "深度学习" [level=3] [ref=e48]
+              - paragraph [ref=e49]: Ian Goodfellow
+              - generic [ref=e51]: 已完成
+          - link "📖 机器学习实战 Peter Harrington 处理中" [ref=e52] [cursor=pointer]:
+            - /url: /books/2
+            - generic [ref=e54]: 📖
+            - generic [ref=e55]:
+              - heading "机器学习实战" [level=3] [ref=e56]
+              - paragraph [ref=e57]: Peter Harrington
+              - generic [ref=e59]: 处理中
+          - link "📖 Python神经网络 Tariq Rashid 待处理" [ref=e60] [cursor=pointer]:
+            - /url: /books/3
+            - generic [ref=e62]: 📖
+            - generic [ref=e63]:
+              - heading "Python神经网络" [level=3] [ref=e64]
+              - paragraph [ref=e65]: Tariq Rashid
+              - generic [ref=e67]: 待处理

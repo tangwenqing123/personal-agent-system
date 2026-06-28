@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="900" viewBox="0 0 1400 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="compGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+
+  <!-- Title -->
+  <text x="700" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#f8fafc" text-anchor="middle">MindForge - 前端页面结构图</text>
+  <text x="700" y="70" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">页面路由与核心组件关系</text>
+
+  <!-- Page Routes -->
+  <g transform="translate(50, 120)">
+    <!-- Sidebar -->
+    <rect x="0" y="0" width="60" height="700" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="30" y="30" font-family="Arial, sans-serif" font-size="20" fill="#3b82f6" text-anchor="middle">M</text>
+    <circle cx="30" cy="70" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="75" font-family="Arial, sans-serif" font-size="12" fill="#3b82f6" text-anchor="middle">📚</text>
+    <circle cx="30" cy="110" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="115" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">🎓</text>
+    <circle cx="30" cy="150" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="155" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">🔥</text>
+    <circle cx="30" cy="190" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="195" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">📝</text>
+    <circle cx="30" cy="230" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="235" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">✍️</text>
+    <circle cx="30" cy="270" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="275" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">📤</text>
+    <circle cx="30" cy="310" r="15" fill="#1e3a5f" stroke="#3b82f6"/>
+    <text x="30" y="315" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">📊</text>
+  </g>
+
+  <!-- Main Content Area -->
+  <g transform="translate(130, 120)">
+    <!-- Header -->
+    <rect x="0" y="0" width="1220" height="50" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="20" y="32" font-family="Arial, sans-serif" font-size="16" fill="#f8fafc" font-weight="bold">MindForge</text>
+    <circle cx="1150" cy="25" r="15" fill="#3b82f6"/>
+    <text x="1150" y="30" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">U</text>
+
+    <!-- Dashboard / Home -->
+    <g transform="translate(20, 70)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">🏠 首页 / 仪表盘</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/dashboard</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">概览统计 | 最近学习 | 快速入口</text>
+    </g>
+
+    <!-- Books -->
+    <g transform="translate(420, 70)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">📚 知识库</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/books</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">书籍列表 | 上传书籍 | 搜索</text>
+    </g>
+
+    <!-- Book Detail -->
+    <g transform="translate(820, 70)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-width="1"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f8fafc" text-anchor="middle">📖 书籍详情</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">/books/:id</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">4元素展示 | 进度 | 语义搜索</text>
+    </g>
+
+    <!-- Learning -->
+    <g transform="translate(20, 200)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">🎓 学习中心</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/learning</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">学习路径 | 今日复习 | 统计</text>
+    </g>
+
+    <!-- Hot Topics -->
+    <g transform="translate(420, 200)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">🔥 热点追踪</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/topics</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">热门话题 | 趋势图表 | 分类</text>
+    </g>
+
+    <!-- Topic Selection -->
+    <g transform="translate(820, 200)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">📝 选题策划</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/selection</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">选题列表 | 审批 | 状态管理</text>
+    </g>
+
+    <!-- Content Create -->
+    <g transform="translate(20, 330)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">✍️ 内容创作</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/content/create</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">文章生成 | 图片生成 | 编辑器</text>
+    </g>
+
+    <!-- Distribution -->
+    <g transform="translate(420, 330)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">📤 分发管理</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/distribution</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">分发状态 | 平台配置 | 历史</text>
+    </g>
+
+    <!-- Data Feedback -->
+    <g transform="translate(820, 330)">
+      <rect x="0" y="0" width="380" height="100" rx="10" fill="url(#pageGrad)" filter="url(#shadow)"/>
+      <text x="190" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">📊 数据反馈</text>
+      <text x="190" y="60" font-family="Arial, sans-serif" font-size="12" fill="#bfdbfe" text-anchor="middle">/feedback</text>
+      <text x="190" y="80" font-family="Arial, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle">数据大屏 | 效果报表 | 趋势</text>
+    </g>
+  </g>
+
+  <!-- Core Components -->
+  <g transform="translate(50, 550)">
+    <rect x="0" y="0" width="1300" height="220" rx="10" fill="none" stroke="#334155"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="16" fill="#10b981" font-weight="bold">🔧 核心组件</text>
+
+    <!-- Knowledge Cards -->
+    <g transform="translate(30, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">知识卡片组件</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">TerminologyCard</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">SchemaCard</text>
+    </g>
+
+    <g transform="translate(185, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">心智模型卡片</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">MentalModelCard</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">FrameworkCard</text>
+    </g>
+
+    <g transform="translate(340, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">学习路径组件</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">LearningPath</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">ReviewCard</text>
+    </g>
+
+    <g transform="translate(495, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">热点图表组件</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">HotTopicChart</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">TrendChart</text>
+    </g>
+
+    <g transform="translate(650, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">选题看板组件</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">TopicBoard</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">ApprovalFlow</text>
+    </g>
+
+    <g transform="translate(805, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">内容编辑器</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">ArticleEditor</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">ImagePicker</text>
+    </g>
+
+    <g transform="translate(960, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">分发组件</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">PlatformSelect</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">SchedulePicker</text>
+    </g>
+
+    <g transform="translate(1115, 45)">
+      <rect x="0" y="0" width="145" height="80" rx="8" fill="url(#compGrad)" filter="url(#shadow)"/>
+      <text x="72" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">数据图表</text>
+      <text x="72" y="50" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">DataDashboard</text>
+      <text x="72" y="65" font-family="Arial, sans-serif" font-size="10" fill="#a7f3d0" text-anchor="middle">AnalyticsCharts</text>
+    </g>
+
+    <!-- Layout Components -->
+    <g transform="translate(30, 140)">
+      <rect x="0" y="0" width="145" height="60" rx="8" fill="#1e293b" stroke="#10b981"/>
+      <text x="72" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#10b981" text-anchor="middle">布局组件</text>
+      <text x="72" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Header / Sidebar</text>
+    </g>
+
+    <g transform="translate(185, 140)">
+      <rect x="0" y="0" width="145" height="60" rx="8" fill="#1e293b" stroke="#10b981"/>
+      <text x="72" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#10b981" text-anchor="middle">通用组件</text>
+      <text x="72" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Button / Input / Modal</text>
+    </g
+
+    <!-- Tech Stack -->
+    <g transform="translate(400, 140)">
+      <rect x="0" y="0" width="200" height="60" rx="8" fill="#1e293b" stroke="#3b82f6"/>
+      <text x="15" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3b82f6" text-anchor="start">技术栈</text>
+      <text x="15" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="start">React18 + TS + Vite + Tailwind</text>
+    </g>
+
+    <g transform="translate(610, 140)">
+      <rect x="0" y="0" width="200" height="60" rx="8" fill="#1e293b" stroke="#f59e0b"/>
+      <text x="15" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#f59e0b" text-anchor="start">状态管理</text>
+      <text x="15" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="start">Zustand + React Query</text>
+    </g>
+
+    <g transform="translate(820, 140)">
+      <rect x="0" y="0" width="200" height="60" rx="8" fill="#1e293b" stroke="#ec4899"/>
+      <text x="15" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ec4899" text-anchor="start">路由</text>
+      <text x="15" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="start">React Router v6</text>
+    </g>
+
+    <g transform="translate(1030, 140)">
+      <rect x="0" y="0" width="145" height="60" rx="8" fill="#1e293b" stroke="#8b5cf6"/>
+      <text x="15" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#8b5cf6" text-anchor="start">可视化</text>
+      <text x="15" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="start">ECharts</text>
+    </g>
+  </g>
+
+  <!-- Navigation Flow -->
+  <g transform="translate(50, 790)">
+    <rect x="0" y="0" width="1300" height="50" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="20" y="30" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8" font-weight="bold">页面导航流程</text>
+    <text x="150" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">首页</text>
+    <text x="190" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="210" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">知识库</text>
+    <text x="270" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="290" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">书籍详情</text>
+    <text x="370" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="390" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">学习</text>
+    <text x="430" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="450" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">热点</text>
+    <text x="490" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="510" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">选题</text>
+    <text x="550" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="570" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">内容</text>
+    <text x="610" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="630" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">分发</text>
+    <text x="670" y="30" font-family="Arial, sans-serif" font-size="11" fill="#64748b">→</text>
+    <text x="690" y="30" font-family="Arial, sans-serif" font-size="11" fill="#3b82f6">反馈</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Users\\\\25714\\\\Desktop\\\\项目\\\\个人项目练习\\\\Agent\\\\.docs\")",
+      "mcp__filesystem__directory_tree",
+      "Bash(pip install *)",
+      "Bash(npm install *)",
+      "Bash(start /B uvicorn app.main:app --host 0.0.0.0 --port 8000)",
+      "Bash(python -m uvicorn app.main:app --host 0.0.0.0 --port 8000)",
+      "Bash(npm run *)",
+      "Bash(timeout 8)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(ping -n 6 127.0.0.1)",
+      "Bash(ping -n 8 127.0.0.1)",
+      "mcp__filesystem__list_directory",
+      "mcp__filesystem__read_text_file"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\25714\\Desktop\\项目\\个人项目练习\\Agent"
+    ]
+  }
+}

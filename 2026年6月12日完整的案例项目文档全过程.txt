@@ -1,0 +1,125 @@
+2026年6月12日完整的案例项目文档全过程
+1，创建README.md
+# 在线笔记应用
+
+一个简洁的在线笔记应用，支持 Markdown 编辑和实时保存。
+
+## 技术栈
+
+- 前端：React 18 + TypeScript + Vite
+- UI 库：Tailwind CSS + Headless UI
+- 编辑器：CodeMirror 6
+- 后端：Supabase (PostgreSQL + Realtime)
+- 部署：Vercel
+
+## 核心功能
+
+1. 用户注册和登录
+2. 创建、编辑、删除笔记
+3. Markdown 实时预览
+4. 笔记自动保存
+5. 笔记搜索
+
+## 目录结构
+
+- `/src/components` - React 组件
+- `/src/pages` - 页面组件
+- `/src/lib` - 工具函数和 API
+- `/src/hooks` - 自定义 Hooks
+- `/src/types` - TypeScript 类型定义
+
+## 开发规范
+
+- 组件使用函数式组件 + Hooks
+- 所有组件必须有 TypeScript 类型
+- 样式只用 Tailwind CSS
+- API 调用统一使用 `/src/lib/api` 中的函数
+- 状态管理使用 Zustand
+
+## 设计风格
+
+- 简约、专业
+- 主色调：#6366F1 (Indigo)
+- 圆角：6px
+- 字体：Inter
+
+2,创建TODO.md
+# 开发进度
+
+## 已完成 ✅
+
+- [x] 项目初始化
+- [x] Supabase 配置
+- [x] 用户认证（注册/登录）
+- [x] 笔记列表页面
+
+## 进行中 🚧
+
+- [ ] 笔记编辑器
+  - [x] CodeMirror 集成
+  - [x] Markdown 语法高亮
+  - [ ] 实时预览
+  - [ ] 自动保存
+
+## 待开发 📋
+
+- [ ] 笔记搜索
+- [ ] 笔记分类/标签
+- [ ] 导出功能
+- [ ] 暗色主题
+
+## 已知问题 🐛
+
+- 编辑器在移动端性能不佳
+- 长笔记加载较慢
+
+3,创建rules规则文件
+
+项目：在线笔记应用
+
+技术栈：
+- React 18 + TypeScript + Vite
+- Tailwind CSS + Headless UI
+- CodeMirror 6
+- Supabase
+- Zustand (状态管理)
+
+代码规范：
+- 使用函数式组件
+- 所有组件必须有 TypeScript 类型定义
+- Props 类型命名：组件名 + Props (如 EditorProps)
+- 样式只用 Tailwind CSS
+- 不使用 any 类型
+- API 调用必须有错误处理
+
+设计规范：
+- 主色调：#6366F1
+- 圆角：rounded-md (6px)
+- 间距：使用 Tailwind 的标准间距 (4, 8, 12, 16...)
+- 按钮：px-4 py-2, hover 时变深色
+- 输入框：border-gray-300, focus 时 border-indigo-500
+
+命名规范：
+- 组件文件：PascalCase (如 NoteEditor.tsx)
+- 工具函数：camelCase (如 formatDate.ts)
+- 常量：UPPER_SNAKE_CASE (如 API_URL)
+
+请始终遵循这些规范。
+
+4，在代码中添加上下文注释
+
+// src/lib/api/notes.ts
+
+/**
+ * 笔记 API 函数集合
+ * 
+ * 技术选择说明：
+ * - 使用 Supabase Client 而不是直接的 SQL
+ * - 所有函数都返回 { data, error } 格式
+ * - 错误统一在这里处理，不抛出异常
+ */
+
+import { supabase } from './supabase';
+import type { Note } from '@/types';
+
+
